@@ -36,7 +36,7 @@ jobs:
       - name: Set up chart-testing
         uses: helm/chart-testing-action@v2.9.0
         with:
-          uv_version: 0.13.7
+          uv_version: 0.14.0
       - name: Run chart-testing for CA (lint)
         run: ct lint --chart-dirs cluster-autoscaler/charts --target-branch ${{ github.event.pull_request.base.ref }}
       - name: Run chart-testing for VPA (lint)
