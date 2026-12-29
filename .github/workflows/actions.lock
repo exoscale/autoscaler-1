@@ -5,13 +5,13 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/ca-benchmark.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'actions/setup-go@v7.0.0'
+        - 'actions/setup-go@v7.1.0'
     '.github/workflows/ca-test.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'actions/setup-go@v7.0.0'
+        - 'actions/setup-go@v7.1.0'
     '.github/workflows/chart-release.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'azure/setup-helm@v5.0.1'
+        - 'azure/setup-helm@v5.1.0'
         - 'helm/chart-releaser-action@v1.9.0'
     '.github/workflows/pr.yaml':
         - 'actions/checkout@v7.0.1'
@@ -21,26 +21,26 @@ workflows:
         - 'losisin/helm-docs-github-action@v2.0.1'
     '.github/workflows/verify.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'actions/setup-go@v7.0.0'
+        - 'actions/setup-go@v7.1.0'
     '.github/workflows/vpa-golangci-lint.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'actions/setup-go@v7.0.0'
-        - 'golangci/golangci-lint-action@v9.3.0'
+        - 'actions/setup-go@v7.1.0'
+        - 'golangci/golangci-lint-action@v10.0.0'
     '.github/workflows/vpa-test.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'actions/setup-go@v7.0.0'
+        - 'actions/setup-go@v7.1.0'
     '.github/workflows/vpa-verify.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'actions/setup-go@v7.0.0'
+        - 'actions/setup-go@v7.1.0'
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
         commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
-    'actions/setup-go@v7.0.0':
-        ref: 'v7.0.0'
-        commit: 'sha1-b7ad1dad31e06c5925ef5d2fc7ad053ef454303e'
+    'actions/setup-go@v7.1.0':
+        ref: 'v7.1.0'
+        commit: 'sha1-d8cbb8045d7f43706b9177cceb36c1f91a6644d5'
         owner_id: 44036562
         repo_id: 192624594
     'astral-sh/setup-uv@c18668ad3cf93ea998bef934396af7bb5c839dc7':
@@ -48,9 +48,9 @@ dependencies:
         commit: 'sha1-c18668ad3cf93ea998bef934396af7bb5c839dc7'
         owner_id: 115962839
         repo_id: 846733598
-    'azure/setup-helm@v5.0.1':
-        ref: 'v5.0.1'
-        commit: 'sha1-9bc31f4ebc9c6b171d7bfbaa5d006ae7abdb4310'
+    'azure/setup-helm@v5.1.0':
+        ref: 'v5.1.0'
+        commit: 'sha1-2f5e7bc67f1f9972ab16657bb795f36d8f04de0e'
         owner_id: 6844498
         repo_id: 210310251
     'dorny/paths-filter@v4.0.3':
@@ -58,9 +58,9 @@ dependencies:
         commit: 'sha1-ceb8a2b8f2d89434be7ff52d3de7ec3738c5cc9d'
         owner_id: 1588572
         repo_id: 265601040
-    'golangci/golangci-lint-action@v9.3.0':
-        ref: 'v9.3.0'
-        commit: 'sha1-ba0d7d2ec06a0ea1cb5fa41b2e4a3ab91d21278a'
+    'golangci/golangci-lint-action@v10.0.0':
+        ref: 'v10.0.0'
+        commit: 'sha1-7ea8a6a1a5d2fe712d3dd4b2c555144a110eb5b6'
         owner_id: 35628013
         repo_id: 232539879
     'helm/chart-releaser-action@v1.9.0':
